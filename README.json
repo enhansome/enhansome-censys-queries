@@ -25,7 +25,7 @@
                         "open_issues": 20,
                         "owner": "Ne0nd0g",
                         "repo": "merlin",
-                        "stars": 5645,
+                        "stars": 5646,
                         "topics": [
                           "agent",
                           "c2",
@@ -63,11 +63,11 @@
                         "id": 139783546,
                         "language": "JavaScript",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-25T19:16:13Z",
+                        "last_commit": "2026-11-28T23:37:31Z",
                         "open_issues": 48,
                         "owner": "its-a-feature",
                         "repo": "Mythic",
-                        "stars": 4948,
+                        "stars": 4954,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T18:47:41.803Z"
@@ -147,7 +147,7 @@
                         "open_issues": 90,
                         "owner": "cobbr",
                         "repo": "Covenant",
-                        "stars": 4759,
+                        "stars": 4758,
                         "topics": [
                           "c2",
                           "covenant",
@@ -234,7 +234,7 @@
                         "open_issues": 236,
                         "owner": "BishopFox",
                         "repo": "sliver",
-                        "stars": 12448,
+                        "stars": 12458,
                         "topics": [
                           "adversarial-attacks",
                           "adversary-simulation",
@@ -285,7 +285,7 @@
                         "open_issues": 267,
                         "owner": "kgretzky",
                         "repo": "evilginx2",
-                        "stars": 15997,
+                        "stars": 16007,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T18:47:41.803Z"
@@ -618,7 +618,7 @@
                         "open_issues": 80,
                         "owner": "google",
                         "repo": "cadvisor",
-                        "stars": 19559,
+                        "stars": 19561,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T18:47:41.803Z"
@@ -650,10 +650,10 @@
                         "language": "Go",
                         "license": "MIT",
                         "last_commit": "2026-11-27T14:50:07Z",
-                        "open_issues": 1027,
+                        "open_issues": 1026,
                         "owner": "traefik",
                         "repo": "traefik",
-                        "stars": 65783,
+                        "stars": 65814,
                         "topics": [
                           "consul",
                           "docker",
@@ -748,11 +748,11 @@
                         "id": 4117355,
                         "language": "JavaScript",
                         "license": "MIT",
-                        "last_commit": "2026-11-27T23:29:14Z",
+                        "last_commit": "2026-11-29T12:41:44Z",
                         "open_issues": 168,
                         "owner": "mongo-express",
                         "repo": "mongo-express",
-                        "stars": 5984,
+                        "stars": 5985,
                         "topics": [
                           "express-middleware",
                           "gui",
@@ -802,7 +802,7 @@
             "open_issues": 13,
             "owner": "jakejarvis",
             "repo": "awesome-shodan-queries",
-            "stars": 7876,
+            "stars": 7878,
             "topics": [
               "awesome",
               "awesome-list",
@@ -840,7 +840,7 @@
             "open_issues": 16,
             "owner": "salesforce",
             "repo": "jarm",
-            "stars": 1334,
+            "stars": 1335,
             "topics": []
           },
           "first_seen": "2026-08-28T18:47:41.803Z"
@@ -913,7 +913,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:38:51.631Z",
+    "last_updated": "2026-11-29T15:39:54.682Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of fascinating and bizarre Censys Search Queries ",
@@ -925,7 +925,7 @@
       "open_issues": 2,
       "owner": "thehappydinoa",
       "repo": "awesome-censys-queries",
-      "stars": 1251,
+      "stars": 1250,
       "topics": [
         "awesome",
         "awesome-list",

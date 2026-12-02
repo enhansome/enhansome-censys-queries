@@ -324,7 +324,7 @@ same_service(port: 7443 and tls.certificates.leaf_data.subject.organization: "My
 <details>
     <summary markdown="span">References</summary>
 
-* <https://github.com/its-a-feature/Mythic> ⭐ 4,956 | 🐛 48 | 🌐 JavaScript | 📅 2026-11-29
+* <https://github.com/its-a-feature/Mythic> ⭐ 4,959 | 🐛 48 | 🌐 JavaScript | 📅 2026-11-29
 * <https://michaelkoczwara.medium.com/hunting-c2-with-shodan-223ca250d06f>
 
 </details>
@@ -354,7 +354,7 @@ same_service(
 <details>
     <summary markdown="span">References</summary>
 
-* <https://github.com/cobbr/Covenant> ⭐ 4,759 | 🐛 90 | 🌐 C# | 📅 2024-07-18
+* <https://github.com/cobbr/Covenant> ⭐ 4,761 | 🐛 90 | 🌐 C# | 📅 2024-07-18
 
 </details>
 
@@ -373,7 +373,7 @@ same_service(
 <details>
     <summary markdown="span">References</summary>
 
-* <https://github.com/nettitude/PoshC2> ⭐ 2,147 | 🐛 26 | 🌐 PowerShell | 📅 2026-11-26
+* <https://github.com/nettitude/PoshC2> ⭐ 2,149 | 🐛 26 | 🌐 PowerShell | 📅 2026-11-26
 
 </details>
 
@@ -395,7 +395,7 @@ same_service(
 <details>
     <summary markdown="span">References</summary>
 
-* <https://github.com/BishopFox/sliver> ⭐ 12,462 | 🐛 234 | 🌐 Go | 📅 2026-11-30
+* <https://github.com/BishopFox/sliver> ⭐ 12,474 | 🐛 234 | 🌐 Go | 📅 2026-12-01
 
 </details>
 
@@ -408,7 +408,7 @@ services.jarm.fingerprint: "20d14d20d21d20d20c20d14d20d20daddf8a68a1444c74b6dbe0
 <details>
     <summary markdown="span">References</summary>
 
-* <https://github.com/kgretzky/evilginx2> ⭐ 16,013 | 🐛 267 | 🌐 Go | 📅 2026-06-10
+* <https://github.com/kgretzky/evilginx2> ⭐ 16,021 | 🐛 267 | 🌐 Go | 📅 2026-06-10
 
 </details>
 
@@ -584,7 +584,7 @@ services.tls.certificates.leaf_data.subject_dn: "C=US, ST=Minnesota, L=Minnetonk
 <details>
     <summary markdown="span">References</summary>
 
-* <https://github.com/nettitude/PoshC2/blob/517903431ab43e6d714b24b0752ba111f5d4c2f1/poshc2/server/Config.py#L137> ⭐ 2,147 | 🐛 26 | 🌐 PowerShell | 📅 2026-11-26
+* <https://github.com/nettitude/PoshC2/blob/517903431ab43e6d714b24b0752ba111f5d4c2f1/poshc2/server/Config.py#L137> ⭐ 2,149 | 🐛 26 | 🌐 PowerShell | 📅 2026-11-26
 * <https://michaelkoczwara.medium.com/hunting-c2-with-shodan-223ca250d06f>
 
 </details>
@@ -708,7 +708,7 @@ same_service(services.http.response.html_title=`cAdvisor - /` and services.http.
 <details>
     <summary markdown="span">References</summary>
 
-* <https://github.com/google/cadvisor> ⭐ 19,563 | 🐛 79 | 🌐 Go | 📅 2026-11-20
+* <https://github.com/google/cadvisor> ⭐ 19,563 | 🐛 81 | 🌐 Go | 📅 2026-11-20
 
 </details>
 
@@ -753,7 +753,7 @@ same_service(services.http.request.uri: "*/dashboard/" and services.http.respons
 <details>
     <summary markdown="span">References</summary>
 
-* <https://github.com/traefik/traefik> ⭐ 65,856 | 🐛 1,035 | 🌐 Go | 📅 2026-11-30
+* <https://github.com/traefik/traefik> ⭐ 65,884 | 🐛 1,035 | 🌐 Go | 📅 2026-12-01
 
 </details>
 
@@ -890,7 +890,7 @@ services.http.response.html_title: "Home - Mongo Express"
 <details>
     <summary markdown="span">References</summary>
 
-* <https://github.com/mongo-express/mongo-express> ⭐ 5,987 | 🐛 168 | 🌐 JavaScript | 📅 2026-11-30
+* <https://github.com/mongo-express/mongo-express> ⭐ 5,987 | 🐛 168 | 🌐 JavaScript | 📅 2026-12-01
 
 </details>
 
@@ -1059,4 +1059,4 @@ not same_service(services.port: 443 and services.name: UNKNOWN and services.tls.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
